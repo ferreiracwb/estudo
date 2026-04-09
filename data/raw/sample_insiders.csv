@@ -1,0 +1,12 @@
+ticker,data,operacao,quantidade,preco,cargo,tipo_negociacao,investidor,valor_total,tipo_insider
+PETR4,2026-01-10,COMPRA,150000,38.2,Controlador,mercado,Acionista Controlador,5730000,CONTROLADOR
+PETR4,2026-02-11,COMPRA,80000,39.1,Diretor de RI,mercado,Diretoria,3128000,DIRETORIA
+PETR4,2026-02-21,VENDA,40000,40.0,Conselheiro,mercado,Conselho,1600000,CONSELHO
+VALE3,2026-01-13,COMPRA,120000,61.3,Companhia - Tesouraria,recompra,Companhia,7356000,COMPANHIA
+VALE3,2026-02-01,COMPRA,95000,62.7,Controlador,mercado,Controlador,5956500,CONTROLADOR
+VALE3,2026-02-23,COMPRA,100000,63.0,Controlador,mercado,Controlador,6300000,CONTROLADOR
+ITUB4,2026-01-04,VENDA,50000,33.5,Diretor Executivo,mercado,Diretoria,1675000,DIRETORIA
+ITUB4,2026-02-04,COMPRA,45000,31.8,Conselheiro,mercado,Conselho,1431000,CONSELHO
+WEGE3,2026-01-17,COMPRA,70000,42.4,Controlador,mercado,Controlador,2968000,CONTROLADOR
+WEGE3,2026-03-03,COMPRA,73000,44.0,Controlador,mercado,Controlador,3212000,CONTROLADOR
+WEGE3,2026-03-27,COMPRA,71000,45.2,Controlador,mercado,Controlador,3209200,CONTROLADOR
